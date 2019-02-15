@@ -4,3 +4,8 @@ To provide the most flexibility when your remote host type is not supported a `C
 
 The following substitutions are available when defining this URL.
 
+| Placeholder    | Description   |
+| -------------  | ------------- |
+| {commit}       | The complete commit hash.  |
+| {commit:short} | The first 6 characters of the commit has.  |
+
