@@ -6,9 +6,9 @@ When selecting the custom host type the following templates must be provided.
 
 | Template | Example |
 | ----------- | --------|
-| Commit | `https://example.com/ben-gibson/GitLink/commit/{commit}` |
-| File at Commit | `https://example.com/ben-gibson/GitLink/commit/{commit}/{file:path}/{file:name}#{line}` |
-| File at Branch | `https://example.com/ben-gibson/GitLink/blob/{branch}/{file:path}/{file:name}#{line}` | 
+| Commit | `https://example.com/super-project/commit/{commit}` |
+| File at Commit | `https://example.com/super-project/commit/{commit}/{file:path}/{file:name}#{line}` |
+| File at Branch | `https://example.com/super-project/blob/{branch}/{file:path}/{file:name}#{line}` | 
 
 
 ## Substitutions
