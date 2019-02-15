@@ -13,7 +13,9 @@ When selecting the custom host type the following templates must be provided.
 
 ## Substitutions
 
-When creating the URL templates the following substitutions are available to you. Note that not all substitutions will be available to every template. To see a list of substitutions supported by a template refer to the URL templates section. 
+When creating the URL templates the following substitutions are available to you. 
+
+**Note: not all substitutions will be available in every template. Refer to the templates for details.**
 
 | Placeholder    | Description   | Example |
 | -------------  | ------------- | ------------- |
@@ -23,3 +25,5 @@ When creating the URL templates the following substitutions are available to you
 | `{file:name}` | The selected file name.  | `GitLink.java` |
 | `{file:path}` | The selected file path.  | `src/uk/co/ben_gibson/git/link` |
 | `{line}` | The selected line number.  | `10` |
+| `{remote:url}` | The full remote url.  | `https://github.com/ben-gibson/GitLink` |
+| `{remote:url:path}` | The remote url path.  | `ben-gibson/GitLink` |
