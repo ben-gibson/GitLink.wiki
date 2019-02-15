@@ -1,0 +1,1 @@
+To provide flexibility a custom host type is supported that lets you define the remote host URL using substitutions.
