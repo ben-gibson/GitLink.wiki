@@ -1,14 +1,25 @@
-To provide the most flexibility when your remote host is not supported a `Custom` host type was added. By using this type you can configure the remote URL `GitLink` will generate by providing URL templates.
+When your remote host is not supported out of the box the `Custom` type can be used to configure the URLs `GitLink` generates using templates and substitutions. This provides a great deal of flexibility and is the same mechanism used internally to generate the URLs for many of the supported hosts such as `GitHub`, `GitLab` and `Bitbucket`.
+
+## Template.
+
+When selecting the custom host type the following templates must be provided.
+
+| Template | Example |
+| ----------- | --------|
+| Commit | `https://example.com/ben-gibson/GitLink/commit/{commit}` |
+| File at Commit | `https://example.com/ben-gibson/GitLink/commit/{commit}/{filePath}/{fileName}#{line}` |
+| File at Branch | `https://example.com/ben-gibson/GitLink/blob/{branch}/{filePath}/{fileName}#{line}` | 
+
 
 ## Substitutions.
 
-When creating the URL templates the following substitutions are available to you.
+When creating the URL templates the following substitutions are available to you. Note that not all substitutions will be available to every template. To see a list of substitutions supported by a template refer to the URL templates section. 
 
-| Placeholder    | Description   |
-| -------------  | ------------- |
-| `{commit}`       | The complete hash of the commit.  |
-| `{commit:short}` | The first 6 characters of the commit hash.  |
-| `{branch}` | The branch.  |
-| `{file:name}` | The selected file name.  |
-| `{file:path}` | The selected file path.  |
-| `{line}` | The selected line number.  |
+| Placeholder    | Description   | Example |
+| -------------  | ------------- | ------------- |
+| `{commit}`       | The complete hash of the commit. | `05fc48765f69d52aa229fc5edc3842ab3d9ff517` |
+| `{commit:short}` | The first 6 characters of the commit hash.  | `05fc48` |
+| `{branch}` | The branch.  | `master` |
+| `{file:name}` | The selected file name.  | `GitLink.java` |
+| `{file:path}` | The selected file path.  | `src/uk/co/ben_gibson/git/link` |
+| `{line}` | The selected line number.  | `10` |
