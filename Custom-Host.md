@@ -4,11 +4,11 @@ When your remote host is not supported out of the box the `Custom` host type can
 
 When selecting the custom host type the following templates must be provided.
 
-| Template | Example |
-| ----------- | --------|
-| Commit | `https://example.com/super-project/commit/{commit}` |
-| File at Commit | `https://example.com/super-project/commit/{commit}/{file:path}/{file:name}#L{line:start}-L{line:end}` |
-| File at Branch | `https://example.com/super-project/blob/{branch}/{file:path}/{file:name}#L{line:start}-L{line:end}` | 
+| Template | Example | Substitutions |
+| ----------- | -------- | -------- |
+| Commit | `https://example.com/super-project/commit/{commit}` | `{remote:*}`, `{commit:*}`  |
+| File at Commit | `https://example.com/super-project/commit/{commit}/{file:path}/{file:name}#L{line:start}-L{line:end}` | `{remote:*}`, `{commit:*}`, `{file:*}`, {line:*}`|
+| File at Branch | `https://example.com/super-project/blob/{branch}/{file:path}/{file:name}#L{line:start}-L{line:end}` | `{remote:*}`, `{branch}`, `{file:*}`, {line:*}` |
 
 
 ## Substitutions
