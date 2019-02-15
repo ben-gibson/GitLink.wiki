@@ -1,6 +1,6 @@
 When your remote host is not supported out of the box the `Custom` type can be used to configure the URLs `GitLink` generates using templates and substitutions. This provides a great deal of flexibility and is the same mechanism used internally to generate the URLs for many of the supported hosts such as `GitHub`, `GitLab` and `Bitbucket`.
 
-## Template.
+## Template
 
 When selecting the custom host type the following templates must be provided.
 
@@ -11,7 +11,7 @@ When selecting the custom host type the following templates must be provided.
 | File at Branch | `https://example.com/ben-gibson/GitLink/blob/{branch}/{file:path}/{file:name}#{line}` | 
 
 
-## Substitutions.
+## Substitutions
 
 When creating the URL templates the following substitutions are available to you. Note that not all substitutions will be available to every template. To see a list of substitutions supported by a template refer to the URL templates section. 
 
