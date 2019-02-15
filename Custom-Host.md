@@ -1,6 +1,6 @@
 When your remote host is not supported out of the box the `Custom` host type can be used to configure the URLs `GitLink` generates using URL templates. This provides a great deal of flexibility and is the same mechanism used internally to generate the URLs for many of the supported hosts such as `GitHub`, `GitLab` and `Bitbucket`.
 
-(##templates)
+## Templates
 
 When selecting the custom host type the following templates must be provided.
 
@@ -15,7 +15,7 @@ When selecting the custom host type the following templates must be provided.
 
 When creating the URL templates the following substitutions are available to you. 
 
-**Note: not all substitutions will be available in every template. Refer to the [[templates section|#templates]] for details.**
+**Note: not all substitutions will be available in every template. Refer to the [templates section](#templates) for details.**
 
 | Placeholder    | Description   | Example |
 | -------------  | ------------- | ------------- |
