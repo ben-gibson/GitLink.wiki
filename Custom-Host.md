@@ -25,5 +25,5 @@ When creating the URL templates the following substitutions are available to you
 | `{file:name}` | The selected file name.  | `GitLink.java` |
 | `{file:path}` | The selected file path.  | `src/uk/co/ben_gibson/git/link` |
 | `{line}` | The selected line number.  | `10` |
-| `{remote:url}` | The full remote url.  | `https://example.com/ben-gibson/super-project` |
+| `{remote:url}` | The remote url.  | `https://example.com/ben-gibson/super-project` |
 | `{remote:url:path}` | The remote url path.  | `ben-gibson/super-project` |
