@@ -7,8 +7,8 @@ When selecting the custom host type the following URL templates must be defined.
 | Template | Example |Available Substitutions |
 | ----------- | -------- | -------- |
 | Commit | `{remote:url}/commit/{commit}` | `{remote:*}`, `{commit:*}`  |
-| File at Commit | `{remote:url}/commit/{commit}/{file:path}/{file:name}#L{line:start}-L{line:end}` | `{remote:*}`, `{commit:*}`, `{file:*}`, `{line:*}`|
-| File at Branch | `{remote:url}/blob/{branch}/{file:path}/{file:name}#L{line:start}-L{line:end}` | `{remote:*}`, `{branch}`, `{file:*}`, `{line:*}` |
+| File at Commit | `{remote:url}/commit/{commit}/{file:path}/{file:name}` | `{remote:*}`, `{commit:*}`, `{file:*}`, `{line:*}`|
+| File at Branch | `{remote:url}/blob/{branch}/{file:path}/{file:name}` | `{remote:*}`, `{branch}`, `{file:*}`, `{line:*}` |
 
 
 ## Substitutions
