@@ -26,5 +26,5 @@ When creating the URL templates the following substitutions are available to you
 | `{file:path}` | The selected file path.  | `src/uk/co/ben_gibson/git/link` |
 | `{line:start}` | The line selection start.  | `10` |
 | `{line:end}` | The line selection end.  | `30` |
-| `{remote:url}` | The remote url.  | `https://example.com/ben-gibson/super-project` |
+| `{remote:url}` | The full remote url.  | `https://example.com/ben-gibson/super-project` |
 | `{remote:url:path}` | The remote url path.  | `ben-gibson/super-project` |
