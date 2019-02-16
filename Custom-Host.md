@@ -15,7 +15,7 @@ When selecting the custom host type the following URL templates must be defined.
 
 When creating the URL templates the following substitutions are available to you. 
 
-**Note: Not all substitutions will be available in every template. Refer to the [templates section](#templates) for details.**
+**Note: Not all substitutions will be available in every template. Refer to the [templates section](#url-templates) for details.**
 
 | Placeholder    | Description   | Example |
 | -------------  | ------------- | ------------- |
