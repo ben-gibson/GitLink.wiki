@@ -29,3 +29,5 @@ When creating the URL templates the following substitutions are available to you
 | `{remote:url}` | The full remote url.  | `https://example.com/ben-gibson/super-project` |
 | `{remote:url:path}` | The remote url path.  | `ben-gibson/super-project` |
 | `{remote:url:path:n}` | A specific part of the remote url path.  | `super-project` |
+
+## Examples
