@@ -29,6 +29,42 @@ When creating the URL templates the following substitutions are available to you
 | `{remote:url}` | The full remote url.  | `https://example.com/ben-gibson/super-project` |
 | `{remote:url:host}` | The remote url host.  | `https://example.com` |
 | `{remote:url:path}` | The remote url path.  | `ben-gibson/super-project` |
-| `{remote:url:path:n}` | A specific part of the remote url path.  | `super-project` |
+| `{remote:url:path:n}` | A specific part of the remote url path starting at `0`.  | `super-project` |
 
 ## Examples
+
+### File at branch
+
+**Input**
+
+* **Remote:** `https://custom.com/ben-gibson/GitLink`
+* **Branch:** `dev`
+* **file:** `src/uk/co/ben_gibson/git/link/Url/Factory/GitHubUrlFactory.java`
+* **line:** `10`
+
+**Template**
+
+`{remote:url:host}/org/{remote:url:path:0}/project/{remote:url:path:1}/blob/{branch}/{file:path}/{file:name}#L{line:start}-L{line:end}`
+
+**Output**
+
+`https://custom.com/org/ben-gibson/project/GitLink/blob/dev/src/uk/co/ben_gibson/git/link/Url/Factory/GitHubUrlFactory.java#L10-10`
+
+***
+
+### File at commit
+
+**Input**
+
+* **Remote:** `https://custom.com/ben-gibson/GitLink`
+* **commit:** `df5527bb3f249fc473caff64000be83f26971d93`
+* **file:** `src/uk/co/ben_gibson/git/link/Url/Factory/GitHubUrlFactory.java`
+* **line:** `10`
+
+**Template**
+
+`{remote:url}/blob/{commit:short}/{file:path}/{file:name}#L{line:start}-L{line:end}`
+
+**Output**
+
+`https://custom.com/ben-gibson/GitLink/blob/df5527/src/uk/co/ben_gibson/git/link/Url/Factory/GitHubUrlFactory.java#L10-10`
