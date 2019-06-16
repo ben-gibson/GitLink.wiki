@@ -27,6 +27,7 @@ When creating the URL templates the following substitutions are available to you
 | `{line:start}` | The line selection start.  | `10` |
 | `{line:end}` | The line selection end.  | `30` |
 | `{remote:url}` | The full remote url.  | `https://example.com/ben-gibson/super-project` |
+| `{remote:url:host}` | The remote url host.  | `https://example.com` |
 | `{remote:url:path}` | The remote url path.  | `ben-gibson/super-project` |
 | `{remote:url:path:n}` | A specific part of the remote url path.  | `super-project` |
 
